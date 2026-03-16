@@ -1,1 +1,1 @@
-# github-version
+This project demonstrates collaborative GitHub workflow using fork and pull request.
